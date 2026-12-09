@@ -1,0 +1,200 @@
+2026-12-09 23:53:08.8136 [14] INFO BaseTest - ========== Individual Test Started: TestMandatoryFieldValidation ==========
+Connection refused (localhost:37019)
+Connection refused (localhost:37019)
+Connection refused (localhost:37019)
+Connection refused (localhost:37019)
+Connection refused (localhost:37019)
+Connection refused (localhost:37019)
+Connection refused (localhost:37019)
+Connection refused (localhost:37019)
+Connection refused (localhost:37019)
+Connection refused (localhost:37019)
+Connection refused (localhost:37019)
+Connection refused (localhost:37019)
+Connection refused (localhost:37019)
+Connection refused (localhost:37019)
+Connection refused (localhost:37019)
+Connection refused (localhost:37019)
+Connection refused (localhost:37019)
+Connection refused (localhost:37019)
+Connection refused (localhost:37019)
+Connection refused (localhost:37019)
+Connection refused (localhost:37019)
+Connection refused (localhost:37019)
+Connection refused (localhost:37019)
+2026-12-09 23:53:23.9891 [14] INFO BrowserConfig - Firefox browser initialized successfully
+2026-12-09 23:53:23.9910 [14] INFO BrowserConfig - Browser firefox initialized for environment: Production
+2026-12-09 23:53:23.9910 [14] INFO BaseTest - WebDriver initialized successfully
+2026-12-09 23:53:23.9931 [14] INFO LoginRegisterTests - TEST CASE: LOG001 - Mandatory field error messages display & clear
+2026-12-09 23:53:23.9945 [14] INFO BasePage - HomePage initialized
+2026-12-09 23:53:23.9945 [14] INFO BasePage - Navigating to: https://www.advantageonlineshopping.com/
+2026-12-09 23:53:25.0599 [14] INFO BasePage - Successfully navigated to: https://www.advantageonlineshopping.com/
+2026-12-09 23:53:25.0604 [14] INFO BasePage - Waiting for the page loader to disappear
+2026-12-09 23:53:25.3310 [14] INFO BasePage - Page loader disappeared
+2026-12-09 23:53:33.3313 [14] INFO BasePage - Home page loaded from: https://www.advantageonlineshopping.com/
+2026-12-09 23:53:33.3330 [14] DEBUG BasePage - Waiting for element to be present: User Icon (Attempt 1/4)
+2026-12-09 23:53:33.3393 [14] DEBUG BasePage - Waiting for element to be present: User Icon (Attempt 1/4)
+2026-12-09 23:53:33.3497 [14] DEBUG BasePage - Element User Icon is displayed: True
+2026-12-09 23:53:33.3506 [14] INFO LoginRegisterTests - STEP 1 PASSED: Home page loaded successfully
+2026-12-09 23:53:33.3506 [14] INFO BasePage - Clicking on user icon to open login/register modal
+2026-12-09 23:53:33.3506 [14] INFO BasePage - Waiting for the page loader to disappear
+2026-12-09 23:53:33.3605 [14] INFO BasePage - Page loader disappeared
+2026-12-09 23:53:33.3605 [14] DEBUG BasePage - Attempting to click on: User Icon (attempt 1/3)
+2026-12-09 23:53:33.3605 [14] INFO BasePage - Waiting for the page loader to disappear
+2026-12-09 23:53:33.3697 [14] INFO BasePage - Page loader disappeared
+2026-12-09 23:53:33.3697 [14] DEBUG BasePage - Waiting for element to be clickable: User Icon
+2026-12-09 23:53:33.3706 [14] INFO BasePage - Waiting for the page loader to disappear
+2026-12-09 23:53:33.3790 [14] INFO BasePage - Page loader disappeared
+2026-12-09 23:53:33.4895 [14] INFO BasePage - Successfully clicked on: User Icon
+2026-12-09 23:53:33.4895 [14] DEBUG BasePage - Waiting for element to be present: Close Modal (Attempt 1/4)
+2026-12-09 23:53:34.4925 [14] INFO BasePage - LoginRegisterModal initialized
+2026-12-09 23:53:34.4957 [14] DEBUG BasePage - Waiting for element to be present: Password Field (Attempt 1/4)
+2026-12-09 23:53:34.5051 [14] DEBUG BasePage - Element Password Field is displayed: True
+2026-12-09 23:53:34.5051 [14] INFO LoginRegisterTests - STEP 2 PASSED: Login/Register modal opened successfully
+2026-12-09 23:53:34.5054 [14] INFO BasePage - Clicking on 'CREATE NEW ACCOUNT' button
+2026-12-09 23:53:34.5054 [14] DEBUG BasePage - Attempting to click on: Create New Account Button (attempt 1/3)
+2026-12-09 23:53:34.5054 [14] INFO BasePage - Waiting for the page loader to disappear
+2026-12-09 23:53:34.5142 [14] INFO BasePage - Page loader disappeared
+2026-12-09 23:53:34.5142 [14] DEBUG BasePage - Waiting for element to be clickable: Create New Account Button
+2026-12-09 23:53:34.5142 [14] INFO BasePage - Waiting for the page loader to disappear
+2026-12-09 23:53:34.5224 [14] INFO BasePage - Page loader disappeared
+2026-12-09 23:53:34.5699 [14] INFO BasePage - Successfully clicked on: Create New Account Button
+2026-12-09 23:53:34.5699 [14] INFO BasePage - Waiting for the page loader to disappear
+2026-12-09 23:53:34.5849 [14] INFO BasePage - Page loader disappeared
+2026-12-09 23:53:35.5911 [14] INFO BasePage - RegisterPage initialized
+2026-12-09 23:53:35.5911 [14] INFO LoginRegisterTests - STEP 3 PASSED: Register page loaded successfully
+2026-12-09 23:53:35.5911 [14] INFO LoginRegisterTests - STEP 4: Interacting with form fields to trigger validation
+2026-12-09 23:53:35.5935 [14] DEBUG BasePage - Waiting for element to be present: Create Account Heading (Attempt 1/4)
+2026-12-09 23:53:35.6013 [14] DEBUG BasePage - Element Create Account Heading is displayed: True
+2026-12-09 23:53:35.6016 [14] INFO BasePage - Interacting with Username field
+2026-12-09 23:53:35.6016 [14] DEBUG BasePage - Attempting to click on: Username Field (attempt 1/3)
+2026-12-09 23:53:35.6016 [14] INFO BasePage - Waiting for the page loader to disappear
+2026-12-09 23:53:35.6084 [14] INFO BasePage - Page loader disappeared
+2026-12-09 23:53:35.6084 [14] DEBUG BasePage - Waiting for element to be clickable: Username Field
+2026-12-09 23:53:35.6084 [14] INFO BasePage - Waiting for the page loader to disappear
+2026-12-09 23:53:35.6164 [14] INFO BasePage - Page loader disappeared
+2026-12-09 23:53:35.6909 [14] INFO BasePage - Successfully clicked on: Username Field
+2026-12-09 23:53:35.6909 [14] DEBUG BasePage - Attempting to click on: Email Field (attempt 1/3)
+2026-12-09 23:53:35.6909 [14] INFO BasePage - Waiting for the page loader to disappear
+2026-12-09 23:53:35.7008 [14] INFO BasePage - Page loader disappeared
+2026-12-09 23:53:35.7008 [14] DEBUG BasePage - Waiting for element to be clickable: Email Field
+2026-12-09 23:53:35.7008 [14] INFO BasePage - Waiting for the page loader to disappear
+2026-12-09 23:53:35.7081 [14] INFO BasePage - Page loader disappeared
+2026-12-09 23:53:35.7889 [14] INFO BasePage - Successfully clicked on: Email Field
+2026-12-09 23:53:35.7889 [14] INFO BasePage - Username field interaction completed
+2026-12-09 23:53:35.7889 [14] DEBUG BaseTest - Waiting for 1 seconds
+2026-12-09 23:53:36.7897 [14] INFO BasePage - Retrieving error messages
+2026-12-09 23:53:36.7921 [14] INFO BasePage - Error message count: 1
+2026-12-09 23:53:36.7921 [14] INFO LoginRegisterTests - Error count after username field interaction: 1
+2026-12-09 23:53:36.7930 [14] INFO BasePage - Interacting with Email field
+2026-12-09 23:53:36.7930 [14] DEBUG BasePage - Attempting to click on: Email Field (attempt 1/3)
+2026-12-09 23:53:36.7930 [14] INFO BasePage - Waiting for the page loader to disappear
+2026-12-09 23:53:36.8009 [14] INFO BasePage - Page loader disappeared
+2026-12-09 23:53:36.8009 [14] DEBUG BasePage - Waiting for element to be clickable: Email Field
+2026-12-09 23:53:36.8009 [14] INFO BasePage - Waiting for the page loader to disappear
+2026-12-09 23:53:36.8116 [14] INFO BasePage - Page loader disappeared
+2026-12-09 23:53:36.8934 [14] INFO BasePage - Successfully clicked on: Email Field
+2026-12-09 23:53:36.8934 [14] DEBUG BasePage - Attempting to click on: Password Field (attempt 1/3)
+2026-12-09 23:53:36.8934 [14] INFO BasePage - Waiting for the page loader to disappear
+2026-12-09 23:53:36.9498 [14] INFO BasePage - Page loader disappeared
+2026-12-09 23:53:36.9794 [14] DEBUG BasePage - Waiting for element to be clickable: Password Field
+2026-12-09 23:53:36.9794 [14] INFO BasePage - Waiting for the page loader to disappear
+2026-12-09 23:53:36.9880 [14] INFO BasePage - Page loader disappeared
+2026-12-09 23:53:37.1017 [14] INFO BasePage - Successfully clicked on: Password Field
+2026-12-09 23:53:37.1017 [14] INFO BasePage - Email field interaction completed
+2026-12-09 23:53:37.1017 [14] DEBUG BaseTest - Waiting for 1 seconds
+2026-12-09 23:53:38.1019 [14] INFO BasePage - Retrieving error messages
+2026-12-09 23:53:38.1047 [14] INFO BasePage - Error message count: 2
+2026-12-09 23:53:38.1047 [14] INFO LoginRegisterTests - Error count after email field interaction: 2
+2026-12-09 23:53:38.1047 [14] INFO BasePage - Interacting with Password field
+2026-12-09 23:53:38.1047 [14] DEBUG BasePage - Attempting to click on: Password Field (attempt 1/3)
+2026-12-09 23:53:38.1047 [14] INFO BasePage - Waiting for the page loader to disappear
+2026-12-09 23:53:38.1120 [14] INFO BasePage - Page loader disappeared
+2026-12-09 23:53:38.1120 [14] DEBUG BasePage - Waiting for element to be clickable: Password Field
+2026-12-09 23:53:38.1120 [14] INFO BasePage - Waiting for the page loader to disappear
+2026-12-09 23:53:38.1187 [14] INFO BasePage - Page loader disappeared
+2026-12-09 23:53:38.1905 [14] INFO BasePage - Successfully clicked on: Password Field
+2026-12-09 23:53:38.1905 [14] DEBUG BasePage - Attempting to click on: Confirm Password Field (attempt 1/3)
+2026-12-09 23:53:38.1905 [14] INFO BasePage - Waiting for the page loader to disappear
+2026-12-09 23:53:38.1985 [14] INFO BasePage - Page loader disappeared
+2026-12-09 23:53:38.1985 [14] DEBUG BasePage - Waiting for element to be clickable: Confirm Password Field
+2026-12-09 23:53:38.1985 [14] INFO BasePage - Waiting for the page loader to disappear
+2026-12-09 23:53:38.2091 [14] INFO BasePage - Page loader disappeared
+2026-12-09 23:53:38.2937 [14] INFO BasePage - Successfully clicked on: Confirm Password Field
+2026-12-09 23:53:38.2937 [14] INFO BasePage - Password field interaction completed
+2026-12-09 23:53:38.2937 [14] DEBUG BaseTest - Waiting for 1 seconds
+2026-12-09 23:53:39.2939 [14] INFO BasePage - Retrieving error messages
+2026-12-09 23:53:39.2962 [14] INFO BasePage - Error message count: 3
+2026-12-09 23:53:39.2962 [14] INFO LoginRegisterTests - Error count after password field interaction: 3
+2026-12-09 23:53:39.2965 [14] INFO BasePage - Interacting with Confirm Password field
+2026-12-09 23:53:39.2965 [14] DEBUG BasePage - Attempting to click on: Confirm Password Field (attempt 1/3)
+2026-12-09 23:53:39.2965 [14] INFO BasePage - Waiting for the page loader to disappear
+2026-12-09 23:53:39.3037 [14] INFO BasePage - Page loader disappeared
+2026-12-09 23:53:39.3037 [14] DEBUG BasePage - Waiting for element to be clickable: Confirm Password Field
+2026-12-09 23:53:39.3037 [14] INFO BasePage - Waiting for the page loader to disappear
+2026-12-09 23:53:39.3104 [14] INFO BasePage - Page loader disappeared
+2026-12-09 23:53:39.3821 [14] INFO BasePage - Successfully clicked on: Confirm Password Field
+2026-12-09 23:53:39.3821 [14] DEBUG BasePage - Attempting to click on: Username Field (attempt 1/3)
+2026-12-09 23:53:39.3821 [14] INFO BasePage - Waiting for the page loader to disappear
+2026-12-09 23:53:39.3912 [14] INFO BasePage - Page loader disappeared
+2026-12-09 23:53:39.3912 [14] DEBUG BasePage - Waiting for element to be clickable: Username Field
+2026-12-09 23:53:39.3912 [14] INFO BasePage - Waiting for the page loader to disappear
+2026-12-09 23:53:39.3987 [14] INFO BasePage - Page loader disappeared
+2026-12-09 23:53:39.4823 [14] INFO BasePage - Successfully clicked on: Username Field
+2026-12-09 23:53:39.4824 [14] INFO BasePage - Confirm Password field interaction completed
+2026-12-09 23:53:39.4824 [14] DEBUG BaseTest - Waiting for 1 seconds
+2026-12-09 23:53:40.4825 [14] INFO BasePage - Retrieving error messages
+2026-12-09 23:53:40.4849 [14] INFO BasePage - Error message count: 3
+2026-12-09 23:53:40.4849 [14] INFO LoginRegisterTests - Total error count after all field interactions: 3
+2026-12-09 23:53:40.4849 [14] INFO LoginRegisterTests - STEP 4 PASSED: Validation errors displayed correctly
+2026-12-09 23:53:40.4849 [14] INFO LoginRegisterTests - STEP 5: Verifying error message content
+2026-12-09 23:53:40.4849 [14] INFO BasePage - Checking if error message is displayed: Username
+2026-12-09 23:53:40.4849 [14] INFO BasePage - Retrieving error messages
+2026-12-09 23:53:40.5003 [14] WARN BasePage - Error message not found: Username
+2026-12-09 23:53:40.5003 [14] INFO BasePage - Checking if error message is displayed: required
+2026-12-09 23:53:40.5003 [14] INFO BasePage - Retrieving error messages
+2026-12-09 23:53:40.5053 [14] INFO BasePage - Error message found: required
+2026-12-09 23:53:40.5054 [14] INFO BasePage - Checking if error message is displayed: Email
+2026-12-09 23:53:40.5054 [14] INFO BasePage - Retrieving error messages
+2026-12-09 23:53:40.5101 [14] INFO BasePage - Error message found: Email
+2026-12-09 23:53:40.5101 [14] INFO BasePage - Checking if error message is displayed: Password
+2026-12-09 23:53:40.5101 [14] INFO BasePage - Retrieving error messages
+2026-12-09 23:53:40.5191 [14] INFO BasePage - Error message found: Password
+2026-12-09 23:53:40.5191 [14] INFO LoginRegisterTests - STEP 5 PASSED: All error messages contain correct content
+2026-12-09 23:53:40.5191 [14] INFO LoginRegisterTests - STEP 6: Generating test data and entering valid data in all fields
+2026-12-09 23:53:40.5536 [14] DEBUG TestDataGenerator - Generated unique username: Auto_Winfield.L
+2026-12-09 23:53:40.5536 [14] DEBUG TestDataGenerator - Generated unique email: Elwin.Larson@example.com
+2026-12-09 23:53:40.5536 [14] DEBUG TestDataGenerator - Generated secure password: PassW0rd@1
+2026-12-09 23:53:40.5536 [14] INFO LoginRegisterTests - Generated Test Data:
+2026-12-09 23:53:40.5536 [14] INFO LoginRegisterTests -   Username: Auto_Winfield.L
+2026-12-09 23:53:40.5536 [14] INFO LoginRegisterTests -   Email: Elwin.Larson@example.com
+2026-12-09 23:53:40.5536 [14] INFO LoginRegisterTests -   First Name: Jordi
+2026-12-09 23:53:40.5536 [14] INFO LoginRegisterTests -   Last Name: Klocko
+2026-12-09 23:53:40.5591 [14] INFO LoginRegisterTests -   Full Address: 15761 Odie Drive, Lake Jerome, North Dakota 53180, Holy See (Vatican City State)
+2026-12-09 23:53:40.5591 [14] INFO BasePage - Filling complete registration form
+2026-12-09 23:53:40.5591 [14] INFO BasePage - Entering username
+2026-12-09 23:53:40.5594 [14] DEBUG BasePage - Attempting to input text in: Username Field
+2026-12-09 23:53:40.5594 [14] DEBUG BasePage - Waiting for element to be visible: Username Field
+2026-12-09 23:53:40.6021 [14] INFO BasePage - Successfully entered text in: Username Field
+2026-12-09 23:53:40.6024 [14] INFO BasePage - Entering email
+2026-12-09 23:53:40.6024 [14] DEBUG BasePage - Attempting to input text in: Email Field
+2026-12-09 23:53:40.6024 [14] DEBUG BasePage - Waiting for element to be visible: Email Field
+2026-12-09 23:53:40.6539 [14] INFO BasePage - Successfully entered text in: Email Field
+2026-12-09 23:53:40.6539 [14] INFO BasePage - Entering password
+2026-12-09 23:53:40.6539 [14] DEBUG BasePage - Attempting to input text in: Password Field
+2026-12-09 23:53:40.6539 [14] DEBUG BasePage - Waiting for element to be visible: Password Field
+2026-12-09 23:53:40.6895 [14] INFO BasePage - Successfully entered text in: Password Field
+2026-12-09 23:53:40.6895 [14] INFO BasePage - Entering confirm password
+2026-12-09 23:53:40.6895 [14] DEBUG BasePage - Attempting to input text in: Confirm Password Field
+2026-12-09 23:53:40.6895 [14] DEBUG BasePage - Waiting for element to be visible: Confirm Password Field
+2026-12-09 23:53:40.7224 [14] INFO BasePage - Successfully entered text in: Confirm Password Field
+2026-12-09 23:53:40.7224 [14] DEBUG BaseTest - Waiting for 2 seconds
+2026-12-09 23:53:42.7226 [14] INFO LoginRegisterTests - STEP 6 PASSED: Valid data entered successfully
+2026-12-09 23:53:42.7226 [14] INFO LoginRegisterTests - STEP 7: Verifying all errors are cleared
+2026-12-09 23:53:42.7226 [14] INFO BasePage - Retrieving error messages
+2026-12-09 23:54:22.7303 [14] INFO BasePage - Error message count: 0
+2026-12-09 23:54:22.7304 [14] INFO BasePage - All errors cleared: True (Error count: 0)
+2026-12-09 23:54:22.7304 [14] INFO LoginRegisterTests - STEP 7 PASSED: All validation errors cleared successfully
+2026-12-09 23:54:22.7304 [14] INFO LoginRegisterTests - TEST CASE LOG001 PASSED SUCCESSFULLY
+2026-12-09 23:54:23.4138 [14] INFO BrowserConfig - Browser closed successfully
+2026-12-09 23:54:23.4138 [14] INFO BaseTest - ========== Individual Test Completed ==========
