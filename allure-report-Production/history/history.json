@@ -1,1 +1,1 @@
-{"7ad6decbae5a364590b6ae48c6e6046f.d41d8cd98f00b204e9800998ecf8427e":{"statistic":{"failed":0,"broken":0,"skipped":0,"passed":1,"unknown":0,"total":1},"items":[{"uid":"23db6386789dd825","status":"passed","time":{"start":1798299041321,"stop":1798299110681,"duration":69360}}]}}
+{"7ad6decbae5a364590b6ae48c6e6046f.d41d8cd98f00b204e9800998ecf8427e":{"statistic":{"failed":0,"broken":0,"skipped":0,"passed":1,"unknown":0,"total":1},"items":[{"uid":"1d8f9c79b26ecaf3","status":"passed","time":{"start":1798386669751,"stop":1798386744656,"duration":74905}}]}}
